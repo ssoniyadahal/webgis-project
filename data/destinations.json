@@ -1,0 +1,197 @@
+[
+  {
+    "name": "Phewa Lake",
+    "cat": "lake",
+    "lat": 28.2096,
+    "lng": 83.9556,
+    "province": "Gandaki",
+    "image": "images/phewa_lake.jpg",
+    "desc": "Largest lake in Gandaki, famous for Barahi Temple island and Annapurna reflections.",
+    "booking_text": "You can book these hotels for your stay near Phewa Lake.",
+    "hotels": [
+      { "name": "Hotel Middle Path & Spa", "url": "https://www.booking.com/searchresults.html?ss=Hotel%20Middle%20Path%20Pokhara" },
+      { "name": "Temple Tree Resort & Spa", "url": "https://www.booking.com/searchresults.html?ss=Temple%20Tree%20Resort%20Pokhara" },
+      { "name": "Bar Peepal Resort", "url": "https://www.booking.com/searchresults.html?ss=Bar%20Peepal%20Resort%20Pokhara" }
+    ]
+  },
+  {
+    "name": "Rara Lake",
+    "cat": "lake",
+    "lat": 29.5264,
+    "lng": 82.0875,
+    "province": "Karnali",
+    "image": "images/rara_lake.jpeg",
+    "desc": "Deepest and most pristine lake in Nepal, turquoise waters at 2990m altitude.",
+    "booking_text": "You can book these hotels for your stay near Rara Lake.",
+    "hotels": [
+      { "name": "Hotel Saileshwar & Lodge", "url": "https://www.booking.com/searchresults.html?ss=Rara%20Lake%20Hotel%20Saileshwar" },
+      { "name": "Rara Lake View Hotel", "url": "https://www.booking.com/searchresults.html?ss=Rara%20Lake%20View%20Hotel" },
+      { "name": "Homestay Near Rara National Park", "url": "https://www.booking.com/searchresults.html?ss=Rara%20National%20Park%20Homestay" }
+    ]
+  },
+  {
+    "name": "Phoksundo Lake",
+    "cat": "lake",
+    "lat": 29.1167,
+    "lng": 82.9667,
+    "province": "Karnali",
+    "image": "images/phoksundo_lake.jpeg",
+    "desc": "Stunning alpine lake in Shey Phoksundo National Park.",
+    "booking_text": "You can book these hotels for your stay near Phoksundo Lake.",
+    "hotels": [
+      { "name": "Phoksundo Lake Resort", "url": "https://www.booking.com/searchresults.html?ss=Phoksundo%20Lake%20Resort" },
+      { "name": "Shey Phoksundo Lodge", "url": "https://www.booking.com/searchresults.html?ss=Shey%20Phoksundo%20Lodge" },
+      { "name": "Dolpa Eco Homestay", "url": "https://www.booking.com/searchresults.html?ss=Dolpa%20Eco%20Homestay" }
+    ]
+  },
+  {
+    "name": "Kathmandu Durbar Square",
+    "cat": "heritage",
+    "lat": 27.7041,
+    "lng": 85.3072,
+    "province": "Bagmati",
+    "image": "images/kathmandu_durbar_square.jpeg",
+    "desc": "UNESCO World Heritage Site — ancient royal palace complex.",
+    "booking_text": "You can book these hotels for your stay near Kathmandu Durbar Square.",
+    "hotels": [
+      { "name": "Kantipur Temple House", "url": "https://www.booking.com/searchresults.html?ss=Kantipur%20Temple%20House%20Kathmandu" },
+      { "name": "Hotel Mulberry", "url": "https://www.booking.com/searchresults.html?ss=Hotel%20Mulberry%20Kathmandu" },
+      { "name": "Living Heritage Boutique Hotel", "url": "https://www.booking.com/searchresults.html?ss=Living%20Heritage%20Kathmandu" }
+    ]
+  },
+  {
+    "name": "Bhaktapur Durbar Square",
+    "cat": "heritage",
+    "lat": 27.6722,
+    "lng": 85.4278,
+    "province": "Bagmati",
+    "image": "images/bhaktapur_durbar_square.jpeg",
+    "desc": "UNESCO World Heritage Site — best preserved medieval city in Nepal.",
+    "booking_text": "You can book these hotels for your stay near Bhaktapur Durbar Square.",
+    "hotels": [
+      { "name": "Hotel Heritage Bhaktapur", "url": "https://www.booking.com/searchresults.html?ss=Hotel%20Heritage%20Bhaktapur" },
+      { "name": "The Nanee Bhaktapur", "url": "https://www.booking.com/searchresults.html?ss=The%20Nanee%20Bhaktapur" },
+      { "name": "Peacock Guest House", "url": "https://www.booking.com/searchresults.html?ss=Peacock%20Guest%20House%20Bhaktapur" }
+    ]
+  },
+  {
+    "name": "Lumbini Sacred Garden",
+    "cat": "heritage",
+    "lat": 27.4833,
+    "lng": 83.2764,
+    "province": "Lumbini",
+    "image": "images/lumbini.jpg",
+    "desc": "UNESCO World Heritage Site — birthplace of Lord Buddha.",
+    "booking_text": "You can book these hotels for your stay near Lumbini.",
+    "hotels": [
+      { "name": "Lumbini Buddha Garden Resort", "url": "https://www.booking.com/searchresults.html?ss=Lumbini%20Buddha%20Garden%20Resort" },
+      { "name": "Hotel Kasai Lumbini", "url": "https://www.booking.com/searchresults.html?ss=Hotel%20Kasai%20Lumbini" },
+      { "name": "Lumbini Hokke Hotel", "url": "https://www.booking.com/searchresults.html?ss=Lumbini%20Hokke%20Hotel" }
+    ]
+  },
+  {
+    "name": "Pashupatinath Temple",
+    "cat": "temple",
+    "lat": 27.7106,
+    "lng": 85.3489,
+    "province": "Bagmati",
+    "image": "images/pashupatinath.jpeg",
+    "desc": "Most sacred Hindu temple in Nepal, UNESCO World Heritage Site.",
+    "booking_text": "You can book these hotels for your stay near Pashupatinath Temple.",
+    "hotels": [
+      { "name": "Hotel Pabera", "url": "https://www.booking.com/searchresults.html?ss=Hotel%20Pabera%20Kathmandu" },
+      { "name": "Airport Hotel Kathmandu", "url": "https://www.booking.com/searchresults.html?ss=Airport%20Hotel%20Kathmandu" },
+      { "name": "Hotel Meridian Suite", "url": "https://www.booking.com/searchresults.html?ss=Hotel%20Meridian%20Suite%20Kathmandu" }
+    ]
+  },
+  {
+    "name": "Boudhanath Stupa",
+    "cat": "temple",
+    "lat": 27.7215,
+    "lng": 85.3620,
+    "province": "Bagmati",
+    "image": "images/boudhanath.jpeg",
+    "desc": "One of the largest stupas in the world.",
+    "booking_text": "You can book these hotels for your stay near Boudhanath Stupa.",
+    "hotels": [
+      { "name": "Hotel Tibet International", "url": "https://www.booking.com/searchresults.html?ss=Hotel%20Tibet%20International%20Kathmandu" },
+      { "name": "Hyatt Regency Kathmandu", "url": "https://www.booking.com/searchresults.html?ss=Hyatt%20Regency%20Kathmandu" },
+      { "name": "Shambaling Boutique Hotel", "url": "https://www.booking.com/searchresults.html?ss=Shambaling%20Boutique%20Hotel" }
+    ]
+  },
+  {
+    "name": "Muktinath Temple",
+    "cat": "temple",
+    "lat": 28.8167,
+    "lng": 83.8667,
+    "province": "Gandaki",
+    "image": "images/muktinath.jpeg",
+    "desc": "Sacred temple at 3710m, revered by both Hindus and Buddhists.",
+    "booking_text": "You can book these hotels for your stay near Muktinath Temple.",
+    "hotels": [
+      { "name": "Hotel Bob Marley", "url": "https://www.booking.com/searchresults.html?ss=Hotel%20Bob%20Marley%20Muktinath" },
+      { "name": "Muktinath Resort", "url": "https://www.booking.com/searchresults.html?ss=Muktinath%20Resort" },
+      { "name": "Hotel Grand Shambala", "url": "https://www.booking.com/searchresults.html?ss=Hotel%20Grand%20Shambala%20Muktinath" }
+    ]
+  },
+  {
+    "name": "Everest Base Camp",
+    "cat": "trekking",
+    "lat": 28.0025,
+    "lng": 86.8528,
+    "province": "Koshi",
+    "image": "images/everest_base_camp.jpeg",
+    "desc": "The iconic trek to the foot of the world's highest mountain at 5364m.",
+    "booking_text": "You can book these hotels for your stay near Everest Base Camp route.",
+    "hotels": [
+      { "name": "Lukla Lodge", "url": "https://www.booking.com/searchresults.html?ss=Lukla%20Lodge" },
+      { "name": "Yeti Mountain Home", "url": "https://www.booking.com/searchresults.html?ss=Yeti%20Mountain%20Home" },
+      { "name": "Namche Bazaar Hotel Sherpa", "url": "https://www.booking.com/searchresults.html?ss=Namche%20Bazaar%20Hotel%20Sherpa" }
+    ]
+  },
+  {
+    "name": "Pokhara",
+    "cat": "trekking",
+    "lat": 28.2096,
+    "lng": 83.9856,
+    "province": "Gandaki",
+    "image": "images/pokhara.jpeg",
+    "desc": "Nepal's adventure capital, gateway to Annapurna and Dhaulagiri treks.",
+    "booking_text": "You can book these hotels for your stay in Pokhara.",
+    "hotels": [
+      { "name": "Hotel Dandelion", "url": "https://www.booking.com/searchresults.html?ss=Hotel%20Dandelion%20Pokhara" },
+      { "name": "Waterfront Resort", "url": "https://www.booking.com/searchresults.html?ss=Waterfront%20Resort%20Pokhara" },
+      { "name": "Sarowar Hotel", "url": "https://www.booking.com/searchresults.html?ss=Sarowar%20Hotel%20Pokhara" }
+    ]
+  },
+  {
+    "name": "Chitwan National Park",
+    "cat": "wildlife",
+    "lat": 27.5,
+    "lng": 84.3333,
+    "province": "Bagmati",
+    "image": "images/chitwan.jpeg",
+    "desc": "UNESCO World Heritage Site, one-horned rhino and Bengal tiger sanctuary.",
+    "booking_text": "You can book these hotels for your stay near Chitwan National Park.",
+    "hotels": [
+      { "name": "Green Park Chitwan", "url": "https://www.booking.com/searchresults.html?ss=Green%20Park%20Chitwan" },
+      { "name": "Jungle Safari Lodge", "url": "https://www.booking.com/searchresults.html?ss=Jungle%20Safari%20Lodge%20Chitwan" },
+      { "name": "Tigerland Safari Resort", "url": "https://www.booking.com/searchresults.html?ss=Tigerland%20Safari%20Resort%20Chitwan" }
+    ]
+  },
+  {
+    "name": "Bardia National Park",
+    "cat": "wildlife",
+    "lat": 28.3667,
+    "lng": 81.5,
+    "province": "Lumbini",
+    "image": "images/bardia.jpeg",
+    "desc": "Largest national park in Terai, best place to spot wild tigers in Nepal.",
+    "booking_text": "You can book these hotels for your stay near Bardia National Park.",
+    "hotels": [
+      { "name": "Bardia Wildlife Resort", "url": "https://www.booking.com/searchresults.html?ss=Bardia%20Wildlife%20Resort" },
+      { "name": "Tiger Tops Karnali Lodge", "url": "https://www.booking.com/searchresults.html?ss=Tiger%20Tops%20Karnali%20Lodge" },
+      { "name": "Babai Resort Bardia", "url": "https://www.booking.com/searchresults.html?ss=Babai%20Resort%20Bardia" }
+    ]
+  }
+]
